@@ -1,0 +1,876 @@
+{
+  "profile": {
+    "name": "Aryaman Vikram Pachauria",
+    "role": "Product Designer",
+    "location": "India",
+    "availability": "Available for projects",
+    "email": "aryaman.pachauria07@gmail.com",
+    "emailNote": "Share a few lines about your product, the problem you're solving, and your timeline — I usually reply within 24–48 hours.",
+    "phone": "+91 9520176984"
+  },
+  "social": [
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/aryaman-vikram-pachauria-912060119/"
+    }
+  ],
+  "capabilities": [
+    {
+      "category": "Product & interaction design",
+      "items": [
+        "Interaction Design",
+        "Visual Design",
+        "Wireframing",
+        "Prototyping",
+        "Responsive Design"
+      ]
+    },
+    {
+      "category": "Research & validation",
+      "items": [
+        "User Research",
+        "Usability Testing",
+        "Journey Mapping",
+        "Storyboarding"
+      ]
+    },
+    {
+      "category": "Designing with AI",
+      "items": [
+        "AI-Powered Workflows",
+        "Predictive Analytics (UX)",
+        "Machine Learning (UX Applications)"
+      ]
+    },
+    {
+      "category": "Systems & consistency",
+      "items": [
+        "System Development",
+        "Style Guide Creation"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "period": "2022 — Present",
+      "role": "Product Designer (Associate UI/UX Designer), Celebal Technologies",
+      "detail": "Led end-to-end product design for Eagle Eye, a data observability SaaS platform. Shipped Lineage Lens and Data Contracts, which cut incident investigation time by 30% and critical data quality issues by 20%. Also designed AI-powered monitoring workflows, a graduate-onboarding LMS, and enterprise Power BI reporting for clients including Polycab India and Bank of Baroda.",
+      "highlights": [
+        "30% faster incident investigation",
+        "20% fewer critical data quality issues",
+        "Led design end-to-end"
+      ]
+    },
+    {
+      "period": "2021 — 2022",
+      "role": "Product Designer, LocalEyes",
+      "detail": "Founding product designer on a hyperlocal community platform, taking it from 0 to 1. Shipped Community Watch and personalized local feeds to build trust and drive activation, growing to 25,000+ users and 2,500+ daily actives within 9 months.",
+      "highlights": [
+        "0 → 1 product",
+        "25,000+ users",
+        "2,500+ daily actives in 9 months"
+      ]
+    },
+    {
+      "period": "2021",
+      "role": "UI/UX Designer, Kistechno Software",
+      "detail": "Designed responsive UI mockups and banner creatives for client e-commerce sites, with a focus on improving conversion funnels.",
+      "highlights": []
+    }
+  ],
+  "process": [
+    {
+      "number": "01",
+      "title": "Discover",
+      "detail": "Understand the problem, audience and opportunity."
+    },
+    {
+      "number": "02",
+      "title": "Define",
+      "detail": "Shape the concept, visual direction and interaction model."
+    },
+    {
+      "number": "03",
+      "title": "Design",
+      "detail": "Develop the visual system and experience."
+    },
+    {
+      "number": "04",
+      "title": "Deliver",
+      "detail": "Translate the concept into detailed screens and flows, ready for engineering."
+    },
+    {
+      "number": "05",
+      "title": "Refine",
+      "detail": "Test, gather feedback and refine before launch."
+    }
+  ],
+  "certificates": [
+    {
+      "title": "AI for Designers",
+      "issuer": "Interaction Design Foundation (IxDF)",
+      "year": "2025"
+    },
+    {
+      "title": "Product Management & Product Design with Generative AI",
+      "issuer": "Udemy",
+      "year": "2025"
+    },
+    {
+      "title": "GenAI Fundamentals for UX Designers + Researchers",
+      "issuer": "Udemy",
+      "year": "2025"
+    },
+    {
+      "title": "HTML, CSS & JavaScript for Web Developers",
+      "issuer": "Johns Hopkins University",
+      "year": "2020"
+    }
+  ],
+  "projects": [
+    {
+      "id": "dataflowx-data-contracts",
+      "number": "01",
+      "name": "DataFlowX — Data Contracts",
+      "tagline": "A governance workflow people actually rely on — replacing scattered YAML files and Slack approvals",
+      "discipline": "Product Design / Enterprise UX",
+      "year": "2024",
+      "layout": "featured",
+      "palette": [
+        "#2e3a63",
+        "#8fa0d6"
+      ],
+      "href": "/work/dataflowx-data-contracts",
+      "internal": true,
+      "image": "/case-studies/dataflowx/cover.png",
+      "system": {
+        "problem": "Schema changes shipped with zero notice — governance ran on Slack threads, not agreements.",
+        "system": "8-module contract platform spanning schema, ownership, ITSM routing and approval workflow.",
+        "role": "Senior Product Designer, end-to-end — research through delivery",
+        "complexity": "Very High",
+        "solution": "Progressive-disclosure creation (UI, YAML, AI) with staged, auditable approvals.",
+        "impact": "68% fewer schema breakages · 90% adoption in 6 months"
+      }
+    },
+    {
+      "id": "localeyes",
+      "number": "02",
+      "name": "LocalEyes",
+      "tagline": "Helping neighbors ask, answer and stay in the loop — built 0 → 1",
+      "discipline": "Product Design / 0 → 1",
+      "year": "2022",
+      "layout": "half",
+      "palette": [
+        "#2a4a44",
+        "#9fc2b8"
+      ],
+      "href": "/work/localeyes",
+      "internal": true,
+      "image": "/case-studies/localeyes/cover.png",
+      "system": {
+        "problem": "No trusted channel existed for neighbors to ask, answer and stay informed locally.",
+        "system": "Ask-and-answer feed plus Community Watch, built as a founding 0 → 1 product.",
+        "role": "Founding Product Designer",
+        "complexity": "High",
+        "solution": "Trust-first feed design and lightweight local Q&A interaction model.",
+        "impact": "25,000+ users · 2,500+ daily actives within 9 months"
+      }
+    }
+  ],
+  "caseStudy": {
+    "caseStudyMeta": {
+      "eyebrow": "Product Design Case Study · Enterprise Data Platform",
+      "title": "Designing trust into data governance",
+      "description": "Data teams had hundreds of pipelines and zero agreements between them. Over seven months, I designed the system that changed that — turning scattered YAML files and Slack approvals into a governance workflow people actually rely on.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "Senior Product Designer"
+        },
+        {
+          "label": "Timeline",
+          "value": "Q2–Q4 2024 · 7 months"
+        },
+        {
+          "label": "Team",
+          "value": "2 PMs · 6 Engineers · 1 Data Architect · Me"
+        },
+        {
+          "label": "Platform",
+          "value": "Enterprise SaaS · Web Application"
+        }
+      ],
+      "tags": [
+        "Information Architecture",
+        "Workflow Design",
+        "Enterprise UX",
+        "Data Governance",
+        "Multi-persona Design"
+      ],
+      "heroMetrics": [
+        {
+          "value": "68%",
+          "label": "Reduction in schema breakages"
+        },
+        {
+          "value": "3×",
+          "label": "Faster contract creation"
+        },
+        {
+          "value": "90%",
+          "label": "Team adoption in 6 months"
+        },
+        {
+          "value": "40%",
+          "label": "Fewer compliance incidents"
+        },
+        {
+          "value": "12,000+",
+          "label": "Data assets now governed by contracts",
+          "wide": true
+        }
+      ],
+      "coverImage": {
+        "src": "/case-studies/dataflowx/screens/contracts-overview-dashboard.webp",
+        "alt": "DataFlowX Contracts Overview dashboard — the primary home screen",
+        "caption": "The Data Contracts home — where every producer, steward, and approver starts their day."
+      }
+    },
+    "sideNavSections": [
+      {
+        "id": "overview",
+        "label": "Overview"
+      },
+      {
+        "id": "challenge",
+        "label": "Challenge"
+      },
+      {
+        "id": "research",
+        "label": "Research"
+      },
+      {
+        "id": "ia",
+        "label": "Architecture"
+      },
+      {
+        "id": "principles",
+        "label": "Principles"
+      },
+      {
+        "id": "workflow",
+        "label": "Workflow"
+      },
+      {
+        "id": "impact",
+        "label": "Impact"
+      },
+      {
+        "id": "reflection",
+        "label": "Reflection"
+      }
+    ],
+    "overview": {
+      "numberLabel": "01 / The Platform",
+      "title": "What is DataFlowX?",
+      "body": [
+        "DataFlowX is an enterprise data observability platform — the tool data engineering teams use to monitor pipelines, catch anomalies, and keep data quality in check at scale.",
+        "But as it grew, the same gap kept surfacing in every conversation I had: there was no formal way for the teams producing data to tell the teams consuming it what to expect. Schemas changed without warning. Ownership was a guessing game. Governance existed on paper, not in practice."
+      ],
+      "quote": {
+        "text": "We had hundreds of pipelines and zero agreements. Every schema change was a surprise — and surprises in production are expensive.",
+        "cite": "Data Engineering Lead, interview participant"
+      },
+      "whyTitle": "Why data contracts?",
+      "whyList": [
+        "Formalize what producers owe consumers — in writing, not in Slack",
+        "Define schema, rules, and quality expectations up front",
+        "Make ownership unambiguous at every level",
+        "Route approvals through structured, auditable workflows"
+      ],
+      "stats": [
+        "12k+ data assets",
+        "4 user personas",
+        "8-module IA"
+      ]
+    },
+    "challenge": {
+      "numberLabel": "02 / The Challenge",
+      "title": "When data has no contract, trust breaks down",
+      "intro": "I spent my first few weeks just listening. What I heard was a system running entirely on goodwill, not process — and goodwill doesn't scale to hundreds of pipelines.",
+      "points": [
+        {
+          "tag": "Pain Point 01",
+          "title": "Schemas broke without warning",
+          "body": "Undocumented changes silently failed downstream pipelines. Teams lost hours debugging, with no clear owner to escalate to — 3–5 breakages a sprint, on average."
+        },
+        {
+          "tag": "Pain Point 02",
+          "title": "Nobody owned the outcome",
+          "body": "When quality slipped, escalations bounced between teams for days — sometimes never landing — because ownership had never been written down anywhere."
+        },
+        {
+          "tag": "Pain Point 03",
+          "title": "Governance lived in Slack threads",
+          "body": "Approvals happened over chat and email. No structure, no audit trail, no way to prove a decision had ever actually been made."
+        }
+      ],
+      "beforeImage": {
+        "src": "/case-studies/dataflowx/screens/before-data-contracts.webp",
+        "alt": "Diagram of data flowing from multiple sources through ingestion, processing, storage and consumption with no formal agreements, leaving every downstream team confused",
+        "caption": "Before Data Contracts: data moved across sources, pipelines and tools with no formal agreements — leaving every downstream team guessing."
+      }
+    },
+    "research": {
+      "numberLabel": "03 / Research & Discovery",
+      "title": "Listening before designing",
+      "intro": "Over six weeks, I ran 24 stakeholder interviews across four user groups, sat in on live data workflows, and traced the existing YAML process step by step. I wasn't hunting for symptoms — I wanted to understand why trust had broken down in the first place.",
+      "quote": {
+        "text": "The existing contract process wasn't broken — it simply didn't exist in any formal, consistent way."
+      },
+      "methods": [
+        "24 in-depth stakeholder interviews (45–60 min each)",
+        "Contextual inquiry alongside live YAML workflows",
+        "Competitive analysis of governance tooling (dbt, Atlan, Alation)",
+        "Survey of 80+ data consumers on pain frequency"
+      ],
+      "personas": [
+        {
+          "tag": "Data Engineers",
+          "title": "Publish with minimal overhead",
+          "body": "Comfortable with YAML, frustrated by having no tooling to validate rules before publishing. Wanted speed, not hand-holding."
+        },
+        {
+          "tag": "Data Stewards",
+          "title": "Visibility into quality state",
+          "body": "Responsible for data quality but flying blind — no view into contracts, violations, or ownership. Needed one operational dashboard."
+        },
+        {
+          "tag": "Governance Teams",
+          "title": "Formal approval workflows",
+          "body": "Approving contracts over email, with no version history or change tracking. Needed structure with real accountability."
+        },
+        {
+          "tag": "Data Consumers",
+          "title": "Proactive SLA awareness",
+          "body": "No idea what SLAs existed for the datasets they depended on. Found out about breaking changes in production, never before."
+        }
+      ],
+      "insightsTitle": "What kept surfacing, interview after interview",
+      "insights": [
+        {
+          "title": "YAML is a barrier, not just a format",
+          "body": "70% of non-engineer stakeholders found it intimidating. The interface needed to abstract it — without stripping it away as a power-user path."
+        },
+        {
+          "title": "Version history is the foundation of trust",
+          "body": "Every group asked for the same thing: what changed, when, and who approved it. Without that trail, governance is theater, not practice."
+        }
+      ]
+    },
+    "ia": {
+      "numberLabel": "04 / Information Architecture",
+      "title": "Structuring an 8-module platform",
+      "intro": "Before sketching a single screen, I mapped the full system — eight modules spanning the entire contract lifecycle, built around five principles that had to hold true for four very different personas at once.",
+      "principles": [
+        "Simple & Scalable",
+        "Role-Based Access",
+        "End-to-End Visibility",
+        "Discoverable & Contextual",
+        "Low Cognitive Load"
+      ],
+      "image": {
+        "src": "/case-studies/dataflowx/information-architecture.jpg",
+        "alt": "Information Architecture diagram for the Data Contract Platform, showing 8 modules connected around the contract lifecycle with cross-cutting capabilities and user roles",
+        "caption": "Information Architecture — 8 modules organized around the Data Contract lifecycle, connected through shared contract state and role-based access."
+      },
+      "modules": [
+        {
+          "tag": "Core Module",
+          "title": "1. Overview Dashboard",
+          "body": "Home base: contract health, recent activity, alerts, and tasks — for every role."
+        },
+        {
+          "tag": "Core Module",
+          "title": "2. Data Contracts",
+          "body": "Full contract CRUD across three creation paths: guided UI, YAML upload, AI assistant."
+        },
+        {
+          "tag": "Configuration",
+          "title": "3. Schema & Rules",
+          "body": "Two-panel view: schema on the left, context-aware rules on the right."
+        },
+        {
+          "tag": "Core Module",
+          "title": "4. Ownership",
+          "body": "Role-based assignment across Engineers, Stewards, and Stakeholders."
+        },
+        {
+          "tag": "Integration",
+          "title": "5. ITSM & Notifications",
+          "body": "Alerts via Teams, Outlook, JIRA, ServiceNow, and Email — configurable per event."
+        },
+        {
+          "tag": "Governance",
+          "title": "6. Approval Workflow",
+          "body": "Submit → Review → Approve/Reject, with comments and a full audit trail."
+        },
+        {
+          "tag": "Configuration",
+          "title": "7. Settings",
+          "body": "Rule library, domains, data sources, tags, and templates — platform-wide."
+        },
+        {
+          "tag": "Core Module",
+          "title": "8. Admin & System",
+          "body": "Users, access control, audit logs, and compliance reporting."
+        }
+      ],
+      "modulesImage": {
+        "src": "/case-studies/dataflowx/modules-wireframes.jpg",
+        "alt": "Annotated wireframe sheet for the Data Contract creation flow across ten panels: the creation stepper, create-table modal, two-panel schema structure, table-level rule modal, add-columns workflow, column-level rules, ownership assignment, ITSM & notification integration, review & submit with governance checklist, and the end-to-end nine-stage user flow with a validation gate at every step",
+        "placeholderLabel": "Module detail screenshot",
+        "caption": "Early wireframes for how the 8 modules come together into one flow — from schema and rules through ownership, ITSM integration, and a governed, validated path to an active contract."
+      },
+      "lifecycle": [
+        "Create",
+        "Define",
+        "Validate",
+        "Approve",
+        "Active",
+        "Monitor",
+        "Breach / Alert"
+      ]
+    },
+    "principles": {
+      "numberLabel": "05 / Design Principles",
+      "title": "Design for trust, not just usability",
+      "intro": "The vision was simple to state and hard to execute: make data contracts feel like a natural part of the workflow, not a compliance burden bolted on top. Three principles carried every decision that followed.",
+      "items": [
+        {
+          "title": "Progressive disclosure",
+          "body": "Reveal complexity only when it's needed. Engineers get YAML; everyone else gets a guided form. Same contract, zero compromise on capability."
+        },
+        {
+          "title": "Visibility builds trust",
+          "body": "Every contract discoverable. Every change auditable. Every owner reachable. Transparency isn't a feature here — it's the product."
+        },
+        {
+          "title": "Scalability by design",
+          "body": "Whatever works for 10 tables has to work for 10,000. Every component — schemas, rules, ownership — was built to be reusable."
+        }
+      ],
+      "prioritizationNote": "With more opportunities than one sprint could hold, I ran a prioritization workshop with PMs and engineering leads, weighing impact against effort. Five flows made the cut for v1: guided contract creation, schema rules, ownership assignment, ITSM routing, and the governance review itself. AI-assisted generation, a public API, and a native mobile app all waited for later."
+    },
+    "workflow": {
+      "numberLabel": "06 / UX Workflow Design",
+      "title": "From concept to interaction",
+      "intro": "Here's how a data producer actually moves through the system in nine steps — from an empty table to an active, governed contract.",
+      "steps": [
+        {
+          "title": "Capture the basics",
+          "body": "The wizard opens on the essentials: contract name, domain, and which source system it reconciles against — Databricks, Azure Dev, or Oracle — plus a short description of what the contract governs. Everything downstream builds on these four fields.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/contract-basic-information.webp",
+            "alt": "Create Data Contract wizard, Step 01 Basic Information, with fields for Contract Name, Select Domain, Source System (Databricks, Azure Dev, Oracle) and Description",
+            "placeholderLabel": "",
+            "caption": "Step 01 — Basic Information: naming the contract and choosing its domain, source system, and description."
+          }
+        },
+        {
+          "title": "Structure the schema",
+          "body": "A two-panel layout splits the work: tables sit in a scalable accordion on the left, while the selected table's rules configure on the right. The split improves focus and clarity, and cuts down on scrolling.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/schema-structure-empty.webp",
+            "alt": "Step 02 Schema & DQ Rules, showing the Schema Structure panel and an empty Create a Table to Manage Rules panel prompting the user to choose an entity from the schema tree",
+            "placeholderLabel": "",
+            "caption": "Step 02 — Schema Structure: the two-panel layout before a table has been added, ready for the first entity."
+          }
+        },
+        {
+          "title": "Create the table",
+          "body": "A lightweight modal captures the table name, database, schema, domain, tags and description. Modal-based creation keeps the page clean, with only the essential fields visible to reduce cognitive load and errors.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/create-new-table-modal.webp",
+            "alt": "Create New Table modal within the Create Data Contract wizard, with fields for Connection Name, Source System, Catalog/Database, Schema, Table, Freshness Target and Completeness Target",
+            "placeholderLabel": "",
+            "caption": "Contract setup — creating a new table with its connection, source system, schema and quality targets."
+          }
+        },
+        {
+          "title": "Add table-level rules",
+          "body": "A standardized modal captures rule name, rule type, and one or more conditions — column, operator, threshold. Consistent rule creation supports governance and multi-condition checks for complex data-quality requirements.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/add-table-level-rule.webp",
+            "alt": "Add New Table Rule form with Measure Type, Measure, Dimension, Severity, Threshold, SLA Response Time, SLA Resolution Time, Confidence Score and Description fields, plus Auto Heal, Required Approval and Auto Enable options",
+            "placeholderLabel": "",
+            "caption": "Adding a table-level rule — measure, severity, threshold and SLA in one standardized form."
+          }
+        },
+        {
+          "title": "Add columns in batch",
+          "body": "Columns are added in bulk — name, data type, nullable — directly beneath the table they belong to. Batch creation saves time and scales to enterprise-sized schemas with 50+ columns per table.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/add-columns-modal.webp",
+            "alt": "Add Columns to claims_bronze modal, listing source columns from Azure Synapse with checkboxes to select which columns and data types to bring into the contract",
+            "placeholderLabel": "",
+            "caption": "Batch column creation — column names and data types are fetched automatically from the source table."
+          }
+        },
+        {
+          "title": "Configure column-level rules",
+          "body": "Selecting a column contextually converts the right panel into that column's rule configurator. Focusing on one column at a time reduces clicks and keeps every option relevant to what's selected.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/add-column-level-rule.webp",
+            "alt": "Column Level Rule panel for a selected column, with an Add New Column Rule form for Measure Type, Measure, Rule Type, Severity, Threshold, SLA Response and Resolution Time, Confidence Score and Description",
+            "placeholderLabel": "",
+            "caption": "Column-level rules — selecting a column swaps in its own rule form, right down to its data type."
+          }
+        },
+        {
+          "title": "Assign ownership",
+          "body": "Every contract names a Data Engineer, Data Steward, and any additional stakeholders, with the option to add more owners as needed. Simple, role-based ownership keeps accountability clear — when something breaks, nobody has to guess who to call.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/create-data-contract-ownership.webp",
+            "alt": "Ownership assignment screen with role-based slots",
+            "placeholderLabel": "",
+            "caption": "Ownership assignment — role-based slots, not one ambiguous field."
+          }
+        },
+        {
+          "title": "Connect ITSM & notifications",
+          "body": "Teams choose which integrations to notify — Teams, Outlook, JIRA, ServiceNow — and which events trigger them: contract creation, breach, approval requests, or completions. Governance shows up where people already work, improving response time and operational visibility.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/itsm-notifications-config.webp",
+            "alt": "ITSM & Notifications step with Teams, Outlook, JIRA and Service Now integration selection, DQ Rule Failure and SLA Breach notification toggles, and channel tags for sales_enablement, Employee_portal and Data Engineering",
+            "placeholderLabel": "",
+            "caption": "ITSM & notification routing — configured per platform, per event, down to the channel."
+          }
+        },
+        {
+          "title": "Review & submit",
+          "body": "A final summary and governance checklist confirm every mandatory element — tables, columns, rules, owners, integrations — is in place before submission unlocks. The contract then moves into staged approval, and a clear confirmation screen closes the loop.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/review-submit-summary.webp",
+            "alt": "Review & Submit summary showing source systems, tables, columns and DQ rule counts, basic contract information, data sources, and a schema and data quality rules breakdown before submission",
+            "placeholderLabel": "",
+            "caption": "Review & submit — every source, table, column and rule totaled up before the contract goes live."
+          }
+        }
+      ]
+    },
+    "decisions": {
+      "numberLabel": "07 / Key UX Decisions",
+      "title": "The decisions that shaped the system",
+      "intro": "Three decisions did more to shape this platform than any single screen — each the result of testing several directions, not first instinct.",
+      "items": [
+        {
+          "tag": "Decision 01",
+          "title": "Modal-driven creation flow",
+          "problem": "Full-page creation forms made users lose track of existing contracts and triggered back-navigation anxiety.",
+          "decision": "A modal overlay with only essential fields at creation — everything else unlocks progressively once the table exists.",
+          "impact": "30% faster time-to-first-table in usability testing. Context preserved, back-navigation eliminated.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/dashboard-create-data-contract-step-2-empty.svg",
+            "alt": "Modal-driven contract creation flow",
+            "caption": "The modal-driven creation flow — essential fields only, at first."
+          }
+        },
+        {
+          "tag": "Decision 02",
+          "title": "Dual-mode creation (UI + YAML)",
+          "problem": "Engineers wanted YAML for reproducibility; non-engineers needed a guided UI. One mode would exclude the other.",
+          "decision": "Three creation paths — guided UI, YAML upload, AI assistant — all producing the exact same contract object underneath.",
+          "impact": "Engineers kept their workflow, non-engineers gained access, and the AI path cut creation time to under 10 minutes.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-choose-option.svg",
+            "alt": "Choosing between guided UI, YAML upload, and AI-assisted creation",
+            "caption": "Three creation paths, one contract object underneath."
+          }
+        },
+        {
+          "tag": "Decision 03",
+          "title": "Pre-submission governance checklist",
+          "problem": "Incomplete contracts reached governance review and got rejected — a back-and-forth that delayed active contracts by weeks.",
+          "decision": "A final review screen with a governance checklist — visually validating every mandatory element before submission unlocks.",
+          "impact": "Rejection rate dropped 55% in pilot. Reviewers processed contracts 40% faster.",
+          "image": {
+            "src": "/case-studies/dataflowx/screens/dashboard-create-data-contract-review-submit.svg",
+            "alt": "Review and submit screen with governance checklist",
+            "caption": "The pre-submission governance checklist."
+          }
+        }
+      ],
+      "aiCallout": {
+        "tag": "Where it's headed",
+        "title": "AI-assisted contract generation",
+        "body": "A newer path lets anyone describe a dataset in plain language. The system reads the table metadata, infers types and relationships, suggests quality rules, and hands back a complete draft contract — editable before anything is submitted. The engineer stays in control; the blank page disappears."
+      }
+    },
+    "impact": {
+      "numberLabel": "07 / Impact & Outcomes",
+      "title": "From fragile to foundational",
+      "stats": [
+        {
+          "value": "68%",
+          "label": "Reduction in schema breakages in production"
+        },
+        {
+          "value": "3×",
+          "label": "Faster contract creation end-to-end"
+        },
+        {
+          "value": "40%",
+          "label": "Fewer compliance incidents reported"
+        },
+        {
+          "value": "90%",
+          "label": "Team adoption within 6 months of launch"
+        }
+      ],
+      "dashboardImage": {
+        "src": "/case-studies/dataflowx/screens/contracts-overview-dashboard.webp",
+        "alt": "DataFlowX Contracts Overview dashboard in production",
+        "caption": "The Overview dashboard, six months post-launch — 12,000+ assets under active contract."
+      },
+      "cards": [
+        {
+          "tag": "Producers & Stewards",
+          "title": "4 hours of documentation → 45 minutes",
+          "body": "Automated validation caught errors before submission. Engineers kept their YAML workflow while gaining checks they used to do by hand. Stewards went from zero visibility to a real-time view of every active contract."
+        },
+        {
+          "tag": "Governance & Organization",
+          "title": "2-week approval cycle → 3 days",
+          "body": "Structured review with pre-submission checks cut rejection cycles dramatically. Twelve thousand-plus data assets are now under formal contract — up from zero, in under six months."
+        }
+      ]
+    },
+    "reflection": {
+      "numberLabel": "08 / Reflection",
+      "title": "What this taught me about enterprise UX",
+      "items": [
+        {
+          "title": "Governance is a design problem",
+          "body": "The biggest realization: poor data governance wasn't a process failure, it was a design failure. Teams already had rules — they lacked tools that made those rules easy enough to actually follow. When the path of least resistance becomes the compliant one, behavior changes on its own."
+        },
+        {
+          "title": "One adaptive interface beats four separate ones",
+          "body": "My first instinct was to build a distinct view per persona. The better answer was a single interface that reads who's looking and adjusts — the right complexity, the right actions, the right information. One system, four experiences, far less to maintain."
+        },
+        {
+          "title": "What I'd do differently",
+          "body": "I'd bring data consumers into the research earlier. Most of my early discovery leaned toward producers and governance teams, so the consumer-facing discovery features were designed last — and it showed. A dedicated consumer journey would have made the \"closing the loop\" story much stronger."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Trust is the product.\nContracts are the mechanism.",
+      "body": "A data contract platform doesn't succeed because of its feature list. It succeeds the moment a producer and a consumer can look at the same dataset and both know — with confidence — what it means, who owns it, and what happens when it breaks. That confidence was the real deliverable.",
+      "tag": "Senior Product Designer · DataFlowX Data Contracts · 2024"
+    }
+  },
+  "localEyes": {
+    "meta": {
+      "eyebrow": "Product Design Case Study · Hyperlocal Social Platform",
+      "title": "LocalEyes",
+      "description": "A social platform connecting people with their locality — ask neighbors questions, share local expertise, and keep up with your neighborhood through an interactive ask-and-answer interface.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "Founding Product Designer"
+        },
+        {
+          "label": "Timeline",
+          "value": "2021 — 2022"
+        },
+        {
+          "label": "Platform",
+          "value": "Mobile · Android"
+        },
+        {
+          "label": "Impact",
+          "value": "25,000+ users · 2,500+ daily actives"
+        }
+      ]
+    },
+    "slides": [
+      {
+        "number": "01",
+        "src": "/case-studies/localeyes/slide-01.png",
+        "alt": "LocalEyes case study — slide 1 of 15"
+      },
+      {
+        "number": "02",
+        "src": "/case-studies/localeyes/slide-02.png",
+        "alt": "LocalEyes case study — slide 2 of 15"
+      },
+      {
+        "number": "03",
+        "src": "/case-studies/localeyes/slide-03.png",
+        "alt": "LocalEyes case study — slide 3 of 15"
+      },
+      {
+        "number": "04",
+        "src": "/case-studies/localeyes/slide-04.png",
+        "alt": "LocalEyes case study — slide 4 of 15"
+      },
+      {
+        "number": "05",
+        "src": "/case-studies/localeyes/slide-05.png",
+        "alt": "LocalEyes case study — slide 5 of 15"
+      },
+      {
+        "number": "06",
+        "src": "/case-studies/localeyes/slide-06.png",
+        "alt": "LocalEyes case study — slide 6 of 15"
+      },
+      {
+        "number": "07",
+        "src": "/case-studies/localeyes/slide-07.png",
+        "alt": "LocalEyes case study — slide 7 of 15"
+      },
+      {
+        "number": "08",
+        "src": "/case-studies/localeyes/slide-08.png",
+        "alt": "LocalEyes case study — slide 8 of 15"
+      },
+      {
+        "number": "09",
+        "src": "/case-studies/localeyes/slide-09.png",
+        "alt": "LocalEyes case study — slide 9 of 15"
+      },
+      {
+        "number": "10",
+        "src": "/case-studies/localeyes/slide-10.png",
+        "alt": "LocalEyes case study — slide 10 of 15"
+      },
+      {
+        "number": "11",
+        "src": "/case-studies/localeyes/slide-11.png",
+        "alt": "LocalEyes case study — slide 11 of 15"
+      },
+      {
+        "number": "12",
+        "src": "/case-studies/localeyes/slide-12.png",
+        "alt": "LocalEyes case study — slide 12 of 15"
+      },
+      {
+        "number": "13",
+        "src": "/case-studies/localeyes/slide-13.png",
+        "alt": "LocalEyes case study — slide 13 of 15"
+      },
+      {
+        "number": "14",
+        "src": "/case-studies/localeyes/slide-14.png",
+        "alt": "LocalEyes case study — slide 14 of 15"
+      },
+      {
+        "number": "15",
+        "src": "/case-studies/localeyes/slide-15.png",
+        "alt": "LocalEyes case study — slide 15 of 15"
+      }
+    ]
+  },
+  "home": {
+    "hero": {
+      "headlineStart": "I design products people",
+      "headlineHighlight": "understand and trust.",
+      "headlineEnd": "",
+      "intro": "Product designer with 4+ years of experience taking ideas from 0 → 1 and untangling complex products — from a neighborhood app used by 25,000+ people to an enterprise platform that 90% of teams adopted within six months.",
+      "primaryCta": "See my work",
+      "secondaryCta": "Say hello",
+      "quickViewCta": "Hiring? Read the 30-second version"
+    },
+    "stats": [
+      {
+        "value": 25000,
+        "suffix": "+",
+        "label": "users reached in 9 months",
+        "context": "LocalEyes · founding designer, 0 → 1",
+        "href": "/work/localeyes"
+      },
+      {
+        "value": 68,
+        "suffix": "%",
+        "label": "fewer schema breakages",
+        "context": "DataFlowX · Data Contracts",
+        "href": "/work/dataflowx-data-contracts"
+      },
+      {
+        "value": 90,
+        "suffix": "%",
+        "label": "team adoption in 6 months",
+        "context": "DataFlowX · Data Contracts",
+        "href": "/work/dataflowx-data-contracts"
+      },
+      {
+        "value": 30,
+        "suffix": "%",
+        "label": "faster incident investigation",
+        "context": "Eagle Eye · Lineage Lens & Data Contracts",
+        "href": "#experience"
+      }
+    ],
+    "sections": {
+      "work": {
+        "eyebrow": "Selected work",
+        "title": "Products I’ve shaped, and what changed",
+        "intro": "Two very different products — one for neighbors, one for enterprise teams. Each starts with a real problem and ends with results you can measure."
+      },
+      "skills": {
+        "eyebrow": "Skills",
+        "title": "What I bring to a team",
+        "intro": "From the first conversation to the shipped product — the skills I lean on to turn messy problems into products people want to use."
+      },
+      "experience": {
+        "eyebrow": "Experience",
+        "title": "Where I’ve made an impact",
+        "intro": "Each role gave me more ownership — from client UI work, to founding designer on a new product, to leading end-to-end design on an enterprise platform."
+      },
+      "process": {
+        "eyebrow": "Process",
+        "title": "How I work",
+        "intro": "Every product is different, but I keep coming back to the same five steps — and I bring the team along for each one."
+      },
+      "certificates": {
+        "eyebrow": "Learning",
+        "title": "Always learning",
+        "intro": "Design and AI move fast, so I keep studying. A few things I’ve completed along the way."
+      },
+      "contact": {
+        "eyebrow": "Say hello",
+        "title": "Have a product to build? Let’s talk.",
+        "intro": "Whether it’s a new product, a tangled workflow, or an early idea — I’d love to hear about it. Let’s make something people actually want to use."
+      }
+    },
+    "quickView": {
+      "title": "Hiring? Here’s the 30-second version.",
+      "intro": "Everything a recruiter or hiring manager usually asks first — no scrolling required.",
+      "rows": [
+        {
+          "label": "Currently",
+          "value": "Product Designer at Celebal Technologies"
+        },
+        {
+          "label": "Experience",
+          "value": "4+ years across 0 → 1 consumer products and enterprise SaaS"
+        },
+        {
+          "label": "Proof",
+          "value": "25,000+ users · 68% fewer schema breakages · 90% team adoption in 6 months"
+        },
+        {
+          "label": "Availability",
+          "value": "Available for projects · replies within 24–48 hours"
+        }
+      ],
+      "strengths": [
+        "0 → 1 product design",
+        "Complex workflows & information architecture",
+        "End-to-end ownership",
+        "Designing with AI"
+      ]
+    }
+  }
+}

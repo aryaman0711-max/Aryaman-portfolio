@@ -1,0 +1,434 @@
+[
+  {
+    "id": "1:22747",
+    "name": "Dashboard | Data Quality Expand Nav | Create Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-create-data-contract",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-create-data-contract.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:22900",
+    "name": "Dashboard | Data Quality Expand Nav | Edit Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-edit-data-contract",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-edit-data-contract.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:23054",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact | Table Level Rules Details",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-table-level-rules-details",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-table-level-rules-details.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:23614",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact | Version History",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-version-history",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-version-history.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:23751",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact | Column Level Details",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-column-level-details",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-column-level-details.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:24272",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact | ITSM & Notifications",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-itsm-notifications",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-itsm-notifications.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:24455",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |ITSm & Notification | Teams",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-itsm-notification-teams",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-itsm-notification-teams.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:24627",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |ITSm & Notification | Teams",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-itsm-notification-teams-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-itsm-notification-teams-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:25018",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |Remediation",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-remediation",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-remediation.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:25360",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |Remediation",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-remediation-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-remediation-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:25816",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |Remediation",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-remediation-3",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-remediation-3.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:26032",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |Remediation",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-remediation-4",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-remediation-4.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:26252",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |Remediation",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-remediation-5",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-remediation-5.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:26467",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |Remediation",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-remediation-6",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-remediation-6.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:26682",
+    "name": "Dashboard | Data Quality Expand Nav | Overall Contact |Monitoring",
+    "slug": "dashboard-data-quality-expand-nav-overall-contact-monitoring",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-overall-contact-monitoring.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:27846",
+    "name": "Dashboard | Data Quality Expand Nav | Create Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-create-data-contract-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-create-data-contract-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:28144",
+    "name": "Dashboard | Data Quality Expand Nav | Create Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-create-data-contract-3",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-create-data-contract-3.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:28442",
+    "name": "Dashboard | Data Quality Expand Nav | Create Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-create-data-contract-4",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-create-data-contract-4.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:28651",
+    "name": "Dashboard | Data Quality Expand Nav | Create Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-create-data-contract-5",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-create-data-contract-5.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:28752",
+    "name": "Dashboard | Data Quality Expand Nav | Choose Option",
+    "slug": "dashboard-data-quality-expand-nav-choose-option",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-choose-option.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:29021",
+    "name": "Dashboard | Data Quality Expand Nav | Choose Option",
+    "slug": "dashboard-data-quality-expand-nav-choose-option-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-choose-option-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:29290",
+    "name": "Dashboard | Data Quality Expand Nav | Upload  Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-upload-data-contract",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-upload-data-contract.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:29570",
+    "name": "Dashboard | Data Quality Expand Nav | Upload  Data Contract",
+    "slug": "dashboard-data-quality-expand-nav-upload-data-contract-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-upload-data-contract-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:29851",
+    "name": "Dashboard | Create Data Contract | Step 2 Empty",
+    "slug": "dashboard-create-data-contract-step-2-empty",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-step-2-empty.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:30016",
+    "name": "Dashboard | Create Data Contract | Edit Data Contract Step 02 ",
+    "slug": "dashboard-create-data-contract-edit-data-contract-step-02",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-edit-data-contract-step-02.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:30482",
+    "name": "Dashboard | Create Data Contract | Cretae Table",
+    "slug": "dashboard-create-data-contract-cretae-table",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-cretae-table.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:30729",
+    "name": "Dashboard | Create Data Contract | Cretae Table",
+    "slug": "dashboard-create-data-contract-cretae-table-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-cretae-table-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:31000",
+    "name": "Dashboard | Create Data Contract | Cretae Table",
+    "slug": "dashboard-create-data-contract-cretae-table-3",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-cretae-table-3.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:31247",
+    "name": "Dashboard | Create Data Contract | Create Table | Table Level Rule",
+    "slug": "dashboard-create-data-contract-create-table-table-level-rule",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-table-table-level-rule.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:31751",
+    "name": "Dashboard | Create Data Contract | Create Table | Edit Table Level Rule",
+    "slug": "dashboard-create-data-contract-create-table-edit-table-level-rule",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-table-edit-table-level-rule.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:32275",
+    "name": "Dashboard | Create Data Contract | Create Table | Table Level Rule",
+    "slug": "dashboard-create-data-contract-create-table-table-level-rule-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-table-table-level-rule-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:32731",
+    "name": "Dashboard | Create Data Contract | Ownership | Data Owners",
+    "slug": "dashboard-create-data-contract-ownership-data-owners",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-data-owners.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:32995",
+    "name": "Dashboard | Create Data Contract | Ownership | Data Owners",
+    "slug": "dashboard-create-data-contract-ownership-data-owners-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-data-owners-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:33256",
+    "name": "Dashboard | Create Data Contract | Ownership | Data Steward",
+    "slug": "dashboard-create-data-contract-ownership-data-steward",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-data-steward.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:33520",
+    "name": "Dashboard | Create Data Contract | Ownership | Data Steward",
+    "slug": "dashboard-create-data-contract-ownership-data-steward-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-data-steward-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:33781",
+    "name": "Dashboard | Create Data Contract | Ownership | Data Steward",
+    "slug": "dashboard-create-data-contract-ownership-data-steward-3",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-data-steward-3.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:34044",
+    "name": "Dashboard | Create Data Contract | Ownership | New User",
+    "slug": "dashboard-create-data-contract-ownership-new-user",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-new-user.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:34278",
+    "name": "Dashboard | Create Data Contract | Ownership | New User",
+    "slug": "dashboard-create-data-contract-ownership-new-user-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-new-user-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:34509",
+    "name": "Dashboard | Create Data Contract | Review & Submit",
+    "slug": "dashboard-create-data-contract-review-submit",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-review-submit.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:34754",
+    "name": "Dashboard | Create Data Contract | Ownership | New User",
+    "slug": "dashboard-create-data-contract-ownership-new-user-3",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-new-user-3.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:35083",
+    "name": "Dashboard | Create Data Contract | Ownership | New User",
+    "slug": "dashboard-create-data-contract-ownership-new-user-4",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-new-user-4.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:35439",
+    "name": "Overall Contract View Page",
+    "slug": "overall-contract-view-page",
+    "file": "/case-studies/dataflowx/screens/overall-contract-view-page.svg",
+    "width": 1091,
+    "height": 1035
+  },
+  {
+    "id": "1:35859",
+    "name": "Overall Contract View Page",
+    "slug": "overall-contract-view-page-2",
+    "file": "/case-studies/dataflowx/screens/overall-contract-view-page-2.svg",
+    "width": 1091,
+    "height": 1049
+  },
+  {
+    "id": "1:36240",
+    "name": "Dashboard | Create Data Contract | Notification | Teams",
+    "slug": "dashboard-create-data-contract-notification-teams",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-notification-teams.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:36413",
+    "name": "Dashboard | Create Data Contract | Notification | Outlook",
+    "slug": "dashboard-create-data-contract-notification-outlook",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-notification-outlook.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:36587",
+    "name": "Dashboard | Create Data Contract | Notification | JIRA",
+    "slug": "dashboard-create-data-contract-notification-jira",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-notification-jira.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:36761",
+    "name": "Dashboard | Create Data Contract | Notification | Service Now",
+    "slug": "dashboard-create-data-contract-notification-service-now",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-notification-service-now.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:36934",
+    "name": "Dashboard | Create Data Contract | Ownership | New User",
+    "slug": "dashboard-create-data-contract-ownership-new-user-5",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-ownership-new-user-5.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:37102",
+    "name": "Dashboard | Create Data Contract | Create Column",
+    "slug": "dashboard-create-data-contract-create-column",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-column.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:37458",
+    "name": "Dashboard | Create Data Contract | Create Column",
+    "slug": "dashboard-create-data-contract-create-column-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-column-2.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:37820",
+    "name": "Dashboard | Create Data Contract | Create Column",
+    "slug": "dashboard-create-data-contract-create-column-3",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-column-3.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:38267",
+    "name": "Dashboard | Create Data Contract | Create Column",
+    "slug": "dashboard-create-data-contract-create-column-4",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-column-4.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:38725",
+    "name": "Dashboard | Data Quality Expand Nav | Agent Activity Logs",
+    "slug": "dashboard-data-quality-expand-nav-agent-activity-logs",
+    "file": "/case-studies/dataflowx/screens/dashboard-data-quality-expand-nav-agent-activity-logs.svg",
+    "width": 1366,
+    "height": 768
+  },
+  {
+    "id": "1:39167",
+    "name": "Dashboard | Create Data Contract | Create Table | Edit Table Level Rule",
+    "slug": "dashboard-create-data-contract-create-table-edit-table-level-rule-2",
+    "file": "/case-studies/dataflowx/screens/dashboard-create-data-contract-create-table-edit-table-level-rule-2.svg",
+    "width": 1366,
+    "height": 768
+  }
+]
