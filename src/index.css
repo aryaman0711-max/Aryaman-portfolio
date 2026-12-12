@@ -16,7 +16,7 @@
   /* Friendly green for "available" signals. Blue stays the only accent. */
   --color-fresh: #1f9d63;
 
-
+  // this is comment
   /* The "contrast band" (Contact/Footer/closing) — deliberately the inverse
      surface, used to keep that climax moment feeling different from the
      page it interrupts. In light mode this is a dark graphite band; in dark
